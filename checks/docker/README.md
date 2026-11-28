@@ -7,7 +7,7 @@ They are implemented in Trivy itself, and their IDs are reserved here so that no
 
 | ID      | Title                                                         | Severity | Implementation |
 |---------|---------------------------------------------------------------|----------|----------------|
-| DS-0032 | setuid and setgid permissions should be removed in the image | HIGH     | Trivy `pkg/scan/local/fileperm.go`, runs with `--image-config-scanners misconfig` and in the `docker-cis-1.6.0` compliance report (control 4.8) |
+| DS-0032 | setuid and setgid permissions should be removed in the image | HIGH     | Trivy `pkg/scan/local/fileperm.go`, runs with `--image-config-scanners misconfig`; not yet mapped in `docker-cis-1.8.0` (control 4.8 stays manual until the check ships in Trivy) |
 
 ### DS-0032
 
